@@ -7,7 +7,7 @@ Tested with rEFInd v0.14.2
 > [!IMPORTANT]
 > This theme is not affiliated with or endorsed by Microsoft. Xbox and Xbox 360 are trademarks of the Microsoft Corporation. All assets are Photoshopped screenshots or recreation/inspiration designs to mimic the Xbox 360 "My Games" menu design as closely as possible.
 
-![Image of the Xbox 360 Metro Dashboard "My Games" theme](https://github.com/Exator921/Xbox360-Metro-GameMenu-rEFInd-Theme/blob/main/Screenshots/xbox360-metro-gamemenu-linux.png)
+![Image of the Xbox 360 Metro Dashboard "My Games" theme](Screenshots/xbox360-metro-gamemenu-linux.png)
 
 The Xbox 360 Metro Dashboard "My Games" menu theme is an adaptation of the "My Games" menu from Xbox 360's Metro Dashboard. OS selections are styled using smaller versions of the Xbox 360's tiles in a more card-like form factor to fit within rEFInd. Other icons such as shut down, restart, or about are Photoshopped images from the dashboard or recreations of the icons I could source to fit within the theme.
 
