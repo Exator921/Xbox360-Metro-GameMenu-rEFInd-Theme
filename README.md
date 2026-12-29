@@ -35,12 +35,12 @@ And with that we can actually mount it (Replace sdc1 with your disk target):
 ```
 sudo mount /dev/sdc1 /mnt/refind
 ```
-If you can access the mount location from your file manager create a `themes` folder within the `refind` folder, if you can't access it from the file manager use this command:
+If you can access the mount location from your file manager create a `themes` folder within the `refind/EFI/boot` folder, if you can't access it from the file manager use this command:
 ```
 sudo mkdir -p /mnt/refind/EFI/boot/themes
 ```
 >[!NOTE]
-> Depending how your rEFInd installed, the directory may be different than this command and throw an error, if it does run `ls /mnt/refind/EFI` to see what folder you're actually looking for.
+> Depending how your rEFInd installed, the directory may be different that what shows in your file manager or this command threw an error cause the directory target doesn't exist. If you don't see boot as a folder in your file manager then look for a folder with a folder named `icons` in it, this folder is where you make the themes folder **(do not put it in `icons`, put it in the folder that contains the `icons` folder)**. If the command failed run `ls /mnt/refind/EFI` to see what folder you're actually looking for.
 
 Then download the [Xbox360-Theme](https://github.com/Exator921/Xbox360-Metro-GameMenu-rEFInd-Theme/tree/main/Xbox360-Theme) folder and put it within the `themes` folder on your rEFInd boot device. Command to do this in terminal (replace [DOWNLOAD LOCATION] with the directory you downloaded the folder to. Also look at the previous note and remember the file path for your theme folder):
 ```
